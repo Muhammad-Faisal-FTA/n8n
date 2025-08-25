@@ -8,8 +8,6 @@ npm-debug.log*
 yarn.lock
 google-generated-credentials.json
 _START_PACKAGE
-.env
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.default.json
 .idea
@@ -40,3 +38,4 @@ packages/testing/**/.cursor/rules/
 .venv
 .ruff_cache
 __pycache__
+config.bat
